@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# build/preview scratch + verification screenshots
+vite.config.js.timestamp-*.mjs
+shot.mjs
+carto.png
+docs.png
+full.png
+hero.png
+lab.png
+manifesto.png
+research.png
